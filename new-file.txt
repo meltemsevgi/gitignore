@@ -1,0 +1,3 @@
+Some contents of the new file
+
+One more line here
